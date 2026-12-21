@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong><a href="https://mohammedmueiz.github.io/">Portfolio</a></strong> &nbsp; · &nbsp;
-  <strong><a href="https://mohammedmueiz.github.io/Mohammed_Mueiz_AI_Engineering.pdf?v=20261220">Résumé (PDF)</a></strong> &nbsp; · &nbsp;
+  <strong><a href="https://mohammedmueiz.github.io/Mohammed_Mueiz_AI_Engineering.pdf?v=2bfd19cd2f25">Résumé (PDF)</a></strong> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/mohammedmueiz">LinkedIn</a> &nbsp; · &nbsp;
   <a href="mailto:mohammedmueiz28@gmail.com">Email me</a>
 </p>
